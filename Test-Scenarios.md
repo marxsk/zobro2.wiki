@@ -14,6 +14,7 @@
 ### Zvířata
 * Test alphabet bar
 * Test filtering ( = .startsWith() on every word)
+  * M - check Medved
 * Click on the animal
 
 ### QR codes
